@@ -1,556 +1,785 @@
 origins = {
-    'Attuned':[
-        'alune',
+    '8-Bit':[
+        'missfortune',
     ],
-    'Blackthorn':[
-        'azir',
-        'malphite',
-        'reksai',
-        'veigar',
-        'warwick',
-    ],
-    'Blossom':[
-        'ahri',
+    'Beach Pop':[
         'ashe',
-        'karma',
-        'masteryi',
-        'rcs',
-        'yorick',
-        'yunara',
-    ],
-    'Bounty Seeker':[
-        'draven',
-    ],
-    'Caustic':[
-        'kogmaw',
-    ],
-    'Coven':[
-        'caitlyn',
-        'camille',
-        'cass',
-        'elise',
-        'morgana',
-    ],
-    'Elderwood':[
-        'alistar',
-        'ezreal',
-        'gnar',
-        'hecarim',
-        'leblanc',
-        'ornn',
-        'xayah',
-    ],
-    'Emerald Aspect':[
+        'graves',
+        'renekton',
+        'syndra',
+        'taliyah',
         'taric',
+        'zac',
+        'zoe',
     ],
-    'Fae':[
-        'lillia',
+    'Boy Band':[
         'rakan',
-        'tristana',
-        'xayah',
     ],
-    'Flora Fatalis':[
-        'fiddlesticks',
-        'soraka',
+    'Classical':[
+        'jhin',
+        'katarina',
+        'nasus',
+        'renata',
+        'samira',
+        'thresh',
+        'vladimir',
     ],
-    'Inferno':[
-        'akali',
-        'amumu',
-        'kennen',
-        'shen',
-        'varus',
+    'Composer':[
+        'malzahar',
     ],
-    'Lunar':[
-        'alune',
-        'aphelios',
-        'diana',
+    'Country':[
+        'alistar',
     ],
-    'Old Growth':[
-        'maokai',
+    'Disco':[
+        'nunu',
     ],
-    'Primal':[
-        'nidalee',
-        'sivir',
+    'EDM':[
+        'jax',
         'vi',
     ],
-    'Riftbeast':[
-        'brambleback',
-        'cinderling',
-        'elderdragon',
-        'gromp',
-        'krug',
-        'mamabeak',
-        'murkwolf',
-        'pebbles',
-        'scuttlecrab',
-        'sentinel',
+    'Emo':[
+        'amumu',
     ],
-    'Rival':[
-        'khazix',
-        'rengar',
+    'Goth':[
+        'zeri',
     ],
-    'Solar':[
-        'kayle',
-        'leona',
-        'sejuani',
+    'Gu Feng':[
+        'janna',
+        'leesin',
+        'wukong',
+        'xayah',
     ],
-    'Sprykin':[
-        'gnar',
+    'Heartsteel':[
+        'alune',
+        'aphelios',
+        'ezreal',
+        'ksante',
+        'kayn',
+        'rcs',
+        'yone',
+    ],
+    'Hyperpop':[
         'kobuko',
-        'rammus',
+        'lulu',
         'teemo',
         'tristana',
-        'veigar',
+        'ziggs',
     ],
-    'Thornmaiden':[
-        'zyra',
+    'Illbeats':[
+        'braum',
+        'draven',
+        'illaoi',
+        'yuumi',
+    ],
+    'Indie':[
+        'seraphine',
+    ],
+    'Ionic Spark':[
+        'annie',
+        'aurora',
+        'briar',
+        'elise',
+        'gwen',
+        'jinx',
+        'lux',
+        'shyvana',
+        'tibbers',
+        'yunara',
+    ],
+    'Jazz':[
+        'bard',
+        'galio',
+        'lucian',
+        'smeech',
+    ],
+    'KDA':[
+        'ahri',
+        'akali',
+        'evelynn',
+        'gragas',
+        'kaisa',
+        'leona',
+        'lillia',
+        'neeko',
+    ],
+    'Mariachi':[
+        'nidalee',
+    ],
+    'One Monster Band':[
+        'baron',
+    ],
+    'Pentakill':[
+        'gnar',
+        'karthus',
+        'kayle',
+        'mordekaiser',
+        'olaf',
+        'viego',
+        'yorick',
+    ],
+    'Producer':[
+        'sona',
+    ],
+    'R&B':[
+        'mel',
+        'rell',
+    ],
+    'Record Mogul':[
+        'drmundo',
+    ],
+    'Rock':[
+        'camille',
+        'locke',
+        'olaf',
+        'pyke',
+        'swain',
+        'varus',
+        'vayne',
+    ],
+    'Synthwave':[
+        'garen',
+    ],
+    'Tango':[
+        'tf',
+    ],
+    'True Damage':[
+        'akali',
+        'ekko',
+        'kennen',
+        'qiyana',
+        'senna',
+        'yasuo',
     ],
 }
 
 classes = {
-    'Adaptor':[
-        'akali',
-        'gromp',
-        'kogmaw',
-        'masteryi',
-        'nidalee',
+    'Arcanist':[
+        'annie',
+        'karthus',
+        'mel',
+        'swain',
+        'vladimir',
+        'ziggs',
+        'zoe',
     ],
-    'Apex Predator':[
-        'elderdragon',
+    'Beat Master':[
+        'rell',
     ],
-    'Avatar':[
-        'lux',
-    ],
-    'Brawler':[
-        'alistar',
-        'gnar',
-        'kobuko',
-        'krug',
-        'reksai',
-        'rcs',
-    ],
-    'Defender':[
-        'fiddlesticks',
-        'lillia',
-        'leona',
-        'ornn',
-        'rammus',
-        'shen',
-    ],
-    'Executioner':[
-        'azir',
-        'ezreal',
+    'Bodyguard':[
+        'jax',
+        'ksante',
         'kennen',
-        'soraka',
-        'yunara',
+        'leona',
+        'lillia',
+        'nasus',
+        'tibbers',
     ],
-    'Greenfather':[
-        'ivern',
+    'Choreographer':[
+        'ahri',
+        'garen',
+        'lulu',
+        'nidalee',
+        'rakan',
+        'renata',
+        'syndra',
+        'viego',
     ],
-    'Hunter':[
-        'ashe',
-        'caitlyn',
-        'cinderling',
-        'sivir',
+    'Collab':[
+        'mystery',
+    ],
+    'Encore':[
+        'ezreal',
+        'jhin',
+        'lucian',
+        'neeko',
+        'taliyah',
+        'varus',
+        'yuumi',
+    ],
+    'Freestyle':[
+        'akali',
+    ],
+    'Frontman':[
+        'elise',
+        'galio',
+        'illaoi',
+        'kobuko',
+        'nunu',
+        'renekton',
+        'rcs',
+        'shyvana',
+        'swain',
+        'thresh',
+    ],
+    'Hitmaker':[
+        'jinx',
+        'lucian',
+        'missfortune',
+        'senna',
         'tristana',
+        'xayah',
     ],
-    'Invoker':[
-        'kogmaw',
-        'morgana',
-        'pebbles',
-        'sentinel',
+    'Hype Man':[
         'teemo',
     ],
     'Juggernaut':[
-        'amumu',
-        'maokai',
-        'rakan',
-        'scuttlecrab',
-        'sejuani',
+        'annie',
+        'braum',
+        'ekko',
+        'gragas',
+        'olaf',
+        'taric',
         'vi',
         'yorick',
+        'zac',
     ],
-    'Monolith':[
-        'malphite',
-    ],
-    'Rapidfire':[
-        'aphelios',
-        'kayle',
-        'mamabeak',
-        'varus',
-        'xayah',
-    ],
-    'Ravager':[
-        'akali',
-        'brambleback',
-        'camille',
-        'diana',
-        'murkwolf',
-        'warwick',
-    ],
-    'Spellweaver':[
-        'ahri',
+    'Manager':[
         'alune',
-        'cass',
-        'fiddlesticks',
-        'karma',
-        'leblanc',
-        'veigar',
+        'drmundo',
+        'leona',
     ],
-    'Summoner':[
-        'azir',
-        'mamabeak',
-        'yorick',
-        'zyra',
+    'Melodic Heart':[
+        'gwen',
     ],
-    'Vanguard':[
-        'diana',
-        'elise',
-        'hecarim',
-        'rakan',
-        'sentinel',
-        'taric',
+    'Prodigy':[
+        'alune',
+        'ekko',
+        'janna',
+        'lux',
+        'malzahar',
+        'neeko',
+    ],
+    'Renegade':[
+        'aurora',
+        'evelynn',
+        'graves',
+        'pyke',
+        'qiyana',
+        'samira',
+    ],
+    'Slayer':[
+        'briar',
+        'camille',
+        'katarina',
+        'kayn',
+        'smeech',
+        'viego',
+        'yasuo',
+        'yone',
+    ],
+    'Swiftstriker':[
+        'ashe',
+        'bard',
+        'jax',
+        'kayle',
+        'locke',
+        'yunara',
+        'zeri',
+        'ziggs',
+    ],
+    'Trickshot':[
+        'draven',
+        'gnar',
+        'kaisa',
+        'samira',
+        'tf',
+        'vayne',
+    ],
+    'Windblessed':[
+        'janna',
     ],
 }
 
 low_pop_traits = [
-    'Attuned',
-    'Bounty Seeker',
-    'Caustic',
-    'Emerald Aspect',
-    'Old Growth',
-    'Thornmaiden',
-    'Apex Predator',
-    'Avatar',
-    'Greenfather',
-    'Monolith',
-    'Rival',
+    '8-Bit',
+    'Boy Band',
+    'Composer',
+    'Country',
+    'Disco',
+    'Emo',
+    'Goth',
+    'Indie',
+    'Mariachi',
+    'One Monster Band',
+    'Record Mogul',
+    'Synthwave',
+    'Tango',
+    'Beat Master',
+    'Freestyle',
+    'Hype Man',
+    'Melodic Heart',
+    'Windblessed',
 ]
 
 champions_data = {
-    'akali':{
-        'name':'Akali',
-        'cost': 1,
-        'thumb':'Akali.webp',
+    'mystery':{
+        'name':'Wild Card Yeehaw',
+        'cost': 5,
+        'thumb':'ken.png',
     },
-    'camille':{
-        'name':'Camille',
+    'elise':{
+        'name':'Elise',
         'cost': 1,
-        'thumb':'Camille.webp',
+        'thumb':'Elise.webp',
     },
-    'cinderling':{
-        'name':'Cinderling',
+    'gnar':{
+        'name':'Gnar',
         'cost': 1,
-        'thumb':'Cinderling.webp',
+        'thumb':'Gnar.webp',
     },
-    'karma':{
-        'name':'Karma',
+    'katarina':{
+        'name':'Katarina',
         'cost': 1,
-        'thumb':'Karma.webp',
+        'thumb':'Katarina.webp',
+    },
+    'kayn':{
+        'name':'Kayn',
+        'cost': 1,
+        'thumb':'Kayn.webp',
+    },
+    'kennen':{
+        'name':'Kennen',
+        'cost': 1,
+        'thumb':'Kennen.webp',
     },
     'kobuko':{
         'name':'Kobuko',
         'cost': 1,
         'thumb':'Kobuko.webp',
     },
-    'leona':{
-        'name':'Leona',
+    'lillia':{
+        'name':'Lil Horse',
         'cost': 1,
-        'thumb':'Leona.webp',
+        'thumb':'Lillia.webp',
     },
-    'ornn':{
-        'name':'Ornn',
+    'neeko':{
+        'name':'Neeko',
         'cost': 1,
-        'thumb':'Ornn.webp',
+        'thumb':'Neeko.webp',
     },
-    'pebbles':{
-        'name':'Pebbles',
+    'olaf':{
+        'name':'Olaf',
         'cost': 1,
-        'thumb':'Pebbles.webp',
+        'thumb':'Olaf.webp',
     },
-    'rakan':{
-        'name':'Rakan',
+    'rcs':{
+        'name':'RCS',
         'cost': 1,
-        'thumb':'Rakan.webp',
+        'thumb':'Sett.webp',
     },
-    'reksai':{
-        'name':'Rek\'Sai',
+    'taric':{
+        'name':'Taric',
         'cost': 1,
-        'thumb':'RekSai.webp',
+        'thumb':'Taric.webp',
     },
     'varus':{
         'name':'Varus',
         'cost': 1,
         'thumb':'Varus.webp',
     },
-    'veigar':{
-        'name':'Veigar',
-        'cost': 1,
-        'thumb':'Veigar.webp',
-    },
-    'xayah':{
-        'name':'Xayah',
-        'cost': 1,
-        'thumb':'Xayah.webp',
-    },
-    'yorick':{
-        'name':'Yorick',
-        'cost': 1,
-        'thumb':'Yorick.webp',
-    },
-    'alistar':{
-        'name':'Alistar',
-        'cost': 2,
-        'thumb':'Alistar.webp',
-    },
-    'caitlyn':{
-        'name':'Caitlyn',
-        'cost': 2,
-        'thumb':'Caitlyn.webp',
-    },
-    'elise':{
-        'name':'Elise',
-        'cost': 2,
-        'thumb':'Elise.webp',
-    },
-    'gromp':{
-        'name':'Gromp',
-        'cost': 2,
-        'thumb':'Gromp.webp',
-    },
-    'kayle':{
-        'name':'Kayle',
-        'cost': 2,
-        'thumb':'Kayle.webp',
-    },
-    'leblanc':{
-        'name':'LeBlanc',
-        'cost': 2,
-        'thumb':'Leblanc.webp',
-    },
-    'murkwolf':{
-        'name':'Murkwolf',
-        'cost': 2,
-        'thumb':'Murkwolf.webp',
-    },
-    'scuttlecrab':{
-        'name':'Scuttlecrab',
-        'cost': 2,
-        'thumb':'Scuttlecrab.webp',
-    },
-    'sejuani':{
-        'name':'Sejuani',
-        'cost': 2,
-        'thumb':'Sejuani.webp',
-    },
-    'shen':{
-        'name':'Shen',
-        'cost': 2,
-        'thumb':'Shen.webp',
-    },
-    'teemo':{
-        'name':'Teemo',
-        'cost': 2,
-        'thumb':'Teemo.webp',
-    },
-    'warwick':{
-        'name':'Warwick',
-        'cost': 2,
-        'thumb':'Warwick.webp',
-    },
     'yunara':{
         'name':'Yunara',
-        'cost': 2,
+        'cost': 1,
         'thumb':'Yunara.webp',
     },
-    'azir':{
-        'name':'Azir',
-        'cost': 3,
-        'thumb':'Azir.webp',
+    'ziggs':{
+        'name':'Ziggs',
+        'cost': 1,
+        'thumb':'Ziggs.webp',
     },
-    'cass':{
-        'name':'Cassiopeia',
-        'cost': 3,
-        'thumb':'Cassiopeia.webp',
+    'zoe':{
+        'name':'Zoe',
+        'cost': 1,
+        'thumb':'Zoe.webp',
     },
-    'diana':{
-        'name':'Diana',
-        'cost': 3,
-        'thumb':'Diana.webp',
+    'annie':{
+        'name':'Annie',
+        'cost': 2,
+        'thumb':'Annie.webp',
     },
-    'fiddlesticks':{
-        'name':'Fiddlesticks',
-        'cost': 3,
-        'thumb':'Fiddlesticks.webp',
+    'ashe':{
+        'name':'Ashe',
+        'cost': 2,
+        'thumb':'Ashe.webp',
     },
-    'hecarim':{
-        'name':'Hecarim',
-        'cost': 3,
-        'thumb':'Hecarim.webp',
+    'camille':{
+        'name':'Camille',
+        'cost': 2,
+        'thumb':'Camille.webp',
     },
-    'khazix':{
-        'name':'Kha\'Zix',
-        'cost': 3,
-        'thumb':'Khazix.webp',
+    'ezreal':{
+        'name':'Ezreal',
+        'cost': 2,
+        'thumb':'Ezreal.webp',
     },
-    'kogmaw':{
-        'name':'Kog\'Maw',
-        'cost': 3,
-        'thumb':'Kogmaw.webp',
+    'gragas':{
+        'name':'Gragas',
+        'cost': 2,
+        'thumb':'Gragas.webp',
     },
-    'krug':{
-        'name':'Krug',
-        'cost': 3,
-        'thumb':'Krug.webp',
+    'illaoi':{
+        'name':'Illaoi',
+        'cost': 2,
+        'thumb':'Illaoi.webp',
     },
-    'mamabeak':{
-        'name':'Mama Beak',
-        'cost': 3,
-        'thumb':'MamaBeak.webp',
+    'jax':{
+        'name':'Jax',
+        'cost': 2,
+        'thumb':'Jax.webp',
     },
-    'masteryi':{
-        'name':'Master Yi',
-        'cost': 3,
-        'thumb':'MasterYi.webp',
+    'karthus':{
+        'name':'Karthus',
+        'cost': 2,
+        'thumb':'Karthus.webp',
     },
-    'rammus':{
-        'name':'Rammus',
-        'cost': 3,
-        'thumb':'Rammus.webp',
+    'lucian':{
+        'name':'Lucian',
+        'cost': 2,
+        'thumb':'Lucian.webp',
     },
-    'rengar':{
-        'name':'Rengar',
-        'cost': 3,
-        'thumb':'Rengar.webp',
+    'lulu':{
+        'name':'Lulu',
+        'cost': 2,
+        'thumb':'Lulu.webp',
+    },
+    'lux':{
+        'name':'Lux',
+        'cost': 2,
+        'thumb':'Lux.webp',
+    },
+    'nasus':{
+        'name':'Nasus',
+        'cost': 2,
+        'thumb':'Nasus.webp',
+    },
+    'qiyana':{
+        'name':'Qiyana',
+        'cost': 2,
+        'thumb':'Qiyana.webp',
+    },
+    'renata':{
+        'name':'Renata Glasc',
+        'cost': 2,
+        'thumb':'RenataGlasc.webp',
+    },
+    'renekton':{
+        'name':'Renekton',
+        'cost': 2,
+        'thumb':'Renekton.webp',
+    },
+    'samira':{
+        'name':'Samira',
+        'cost': 2,
+        'thumb':'Samira.webp',
+    },
+    'seraphine':{
+        'name':'Seraphine',
+        'cost': 2,
+        'thumb':'Seraphine.webp',
     },
     'tristana':{
         'name':'Tristana',
-        'cost': 3,
+        'cost': 2,
         'thumb':'Tristana.webp',
     },
-    'vi':{
-        'name':'Vi',
+    'amumu':{
+        'name':'Amumu',
         'cost': 3,
-        'thumb':'Vi.webp',
+        'thumb':'Amumu.webp',
+    },
+    'bard':{
+        'name':'Bard',
+        'cost': 3,
+        'thumb':'Bard.webp',
+    },
+    'braum':{
+        'name':'Braum',
+        'cost': 3,
+        'thumb':'Braum.webp',
+    },
+    'briar':{
+        'name':'Briar',
+        'cost': 3,
+        'thumb':'Briar.webp',
+    },
+    'draven':{
+        'name':'Draven',
+        'cost': 3,
+        'thumb':'Draven.webp',
+    },
+    'ekko':{
+        'name':'Ekko',
+        'cost': 3,
+        'thumb':'Ekko.webp',
+    },
+    'evelynn':{
+        'name':'Evelynn',
+        'cost': 3,
+        'thumb':'Evelynn.webp',
+    },
+    'galio':{
+        'name':'Galio',
+        'cost': 3,
+        'thumb':'Galio.webp',
+    },
+    'ksante':{
+        'name':'K\'Sante',
+        'cost': 3,
+        'thumb':'KSante.webp',
+    },
+    'kaisa':{
+        'name':'Kai\'Sa',
+        'cost': 3,
+        'thumb':'KaiSa.webp',
+    },
+    'malzahar':{
+        'name':'Malzahar',
+        'cost': 3,
+        'thumb':'Malzahar.webp',
+    },
+    'senna':{
+        'name':'Senna',
+        'cost': 3,
+        'thumb':'Senna.webp',
+    },
+    'swain':{
+        'name':'Swain',
+        'cost': 3,
+        'thumb':'Swain.webp',
+    },
+    'syndra':{
+        'name':'Syndra',
+        'cost': 3,
+        'thumb':'Syndra.webp',
+    },
+    'tibbers':{
+        'name':'Tibbers',
+        'cost': 3,
+        'thumb':'Tibbers.webp',
+    },
+    'viego':{
+        'name':'Viego',
+        'cost': 3,
+        'thumb':'Viego.webp',
     },
     'ahri':{
         'name':'Ahri',
         'cost': 4,
         'thumb':'Ahri.webp',
     },
-    'amumu':{
-        'name':'Amumu',
+    'alistar':{
+        'name':'Alistar',
         'cost': 4,
-        'thumb':'Amumu.webp',
-    },
-    'aphelios':{
-        'name':'Aphelios',
-        'cost': 4,
-        'thumb':'Aphelios.webp',
-    },
-    'brambleback':{
-        'name':'Brambleback',
-        'cost': 4,
-        'thumb':'Brambleback.webp',
-    },
-    'ezreal':{
-        'name':'Ezreal',
-        'cost': 4,
-        'thumb':'Ezreal.webp',
-    },
-    'lillia':{
-        'name':'Lillia',
-        'cost': 4,
-        'thumb':'Lillia.webp',
-    },
-    'malphite':{
-        'name':'Malphite',
-        'cost': 4,
-        'thumb':'Malphite.webp',
-    },
-    'morgana':{
-        'name':'Morgana',
-        'cost': 4,
-        'thumb':'Morgana.webp',
-    },
-    'nidalee':{
-        'name':'Nidalee',
-        'cost': 4,
-        'thumb':'Nidalee.webp',
-    },
-    'sentinel':{
-        'name':'Sentinel',
-        'cost': 4,
-        'thumb':'Sentinel.webp',
-    },
-    'rcs':{
-        'name':'Republican Candidate Sett',
-        'cost': 4,
-        'thumb':'Sett.webp',
-    },
-    'sivir':{
-        'name':'Sivir',
-        'cost': 4,
-        'thumb':'Sivir.webp',
-    },
-    'soraka':{
-        'name':'Soraka Flocka Flame',
-        'cost': 4,
-        'thumb':'Soraka.webp',
-    },
-    'zyra':{
-        'name':'Zyra',
-        'cost': 4,
-        'thumb':'Zyra.webp',
+        'thumb':'Alistar.webp',
     },
     'alune':{
         'name':'Alune',
-        'cost': 5,
+        'cost': 4,
         'thumb':'Alune.webp',
     },
-    'ashe':{
-        'name':'Ashe',
-        'cost': 5,
-        'thumb':'Ashe.webp',
+    'aurora':{
+        'name':'Aurora',
+        'cost': 4,
+        'thumb':'Aurora.webp',
     },
-    'draven':{
-        'name':'Draven',
-        'cost': 5,
-        'thumb':'Draven.webp',
+    'garen':{
+        'name':'Garen',
+        'cost': 4,
+        'thumb':'Garen.webp',
     },
-    'elderdragon':{
-        'name':'Elder Dragon',
-        'cost': 5,
-        'thumb':'ElderDragon.webp',
+    'graves':{
+        'name':'Graves',
+        'cost': 4,
+        'thumb':'Graves.webp',
     },
-    'gnar':{
-        'name':'Gnar',
-        'cost': 5,
-        'thumb':'Gnar.webp',
+    'jhin':{
+        'name':'Jhin',
+        'cost': 4,
+        'thumb':'Jhin.webp',
     },
-    'ivern':{
-        'name':'Ivern',
-        'cost': 5,
-        'thumb':'Ivern.webp',
+    'jinx':{
+        'name':'Jinx',
+        'cost': 4,
+        'thumb':'Jinx.webp',
     },
-    'kennen':{
-        'name':'Kennen',
-        'cost': 5,
-        'thumb':'Kennen.webp',
+    'kayle':{
+        'name':'Kayle',
+        'cost': 4,
+        'thumb':'Kayle.webp',
     },
-    'lux':{
-        'name':'Lux',
-        'cost': 5,
-        'thumb':'Lux.webp',
+    'leona':{
+        'name':'Leona',
+        'cost': 4,
+        'thumb':'Leona.webp',
     },
-    'maokai':{
-        'name':'Maokai',
-        'cost': 5,
-        'thumb':'Maokai.webp',
+    'locke':{
+        'name':'Locke',
+        'cost': 4,
+        'thumb':'Locke.webp',
     },
-    'taric':{
-        'name':'Taric',
+    'mel':{
+        'name':'Mel',
+        'cost': 4,
+        'thumb':'Mel.webp',
+    },
+    'shyvana':{
+        'name':'Shyvana',
+        'cost': 4,
+        'thumb':'Shyvana.webp',
+    },
+    'thresh':{
+        'name':'Thresh',
+        'cost': 4,
+        'thumb':'Thresh.webp',
+    },
+    'vayne':{
+        'name':'Vayne',
+        'cost': 4,
+        'thumb':'Vayne.webp',
+    },
+    'wukong':{
+        'name':'Wukong',
+        'cost': 4,
+        'thumb':'Wukong.webp',
+    },
+    'xayah':{
+        'name':'Xayah',
+        'cost': 4,
+        'thumb':'Xayah.webp',
+    },
+    'yasuo':{
+        'name':'Yasuo',
+        'cost': 4,
+        'thumb':'Yasuo.webp',
+    },
+    'yone':{
+        'name':'Yone',
+        'cost': 4,
+        'thumb':'Yone.webp',
+    },
+    'yorick':{
+        'name':'Yorick',
+        'cost': 4,
+        'thumb':'Yorick.webp',
+    },
+    'yuumi':{
+        'name':'Yuumi',
+        'cost': 4,
+        'thumb':'Yuumi.webp',
+    },
+    'zac':{
+        'name':'Zac',
+        'cost': 4,
+        'thumb':'Zac.webp',
+    },
+    'akali':{
+        'name':'Akali',
         'cost': 5,
-        'thumb':'Taric.webp',
+        'thumb':'Akali.webp',
+    },
+    'aphelios':{
+        'name':'Aphelios',
+        'cost': 5,
+        'thumb':'Aphelios.webp',
+    },
+    'drmundo':{
+        'name':'Dr. Mundo',
+        'cost': 5,
+        'thumb':'DrMundo.webp',
+    },
+    'gwen':{
+        'name':'Gwen',
+        'cost': 5,
+        'thumb':'Gwen.webp',
+    },
+    'janna':{
+        'name':'Janna',
+        'cost': 5,
+        'thumb':'Janna.webp',
+    },
+    'leesin':{
+        'name':'Lee Sin',
+        'cost': 5,
+        'thumb':'LeeSin.webp',
+    },
+    'missfortune':{
+        'name':'MF',
+        'cost': 5,
+        'thumb':'MissFortune.webp',
+    },
+    'mordekaiser':{
+        'name':'Mordekaiser',
+        'cost': 5,
+        'thumb':'Mordekaiser.webp',
+    },
+    'nidalee':{
+        'name':'Nidalee',
+        'cost': 5,
+        'thumb':'Nidalee.webp',
+    },
+    'nunu':{
+        'name':'Nunu',
+        'cost': 5,
+        'thumb':'Nunu.webp',
+    },
+    'pyke':{
+        'name':'Pyke',
+        'cost': 5,
+        'thumb':'Pyke.webp',
+    },
+    'rell':{
+        'name':'Rell',
+        'cost': 5,
+        'thumb':'Rell.webp',
+    },
+    'taliyah':{
+        'name':'Taliyah',
+        'cost': 5,
+        'thumb':'Taliyah.webp',
+    },
+    'teemo':{
+        'name':'Teemo',
+        'cost': 5,
+        'thumb':'Teemo.webp',
+    },
+    'tf':{
+        'name':'TF',
+        'cost': 5,
+        'thumb':'TwistedFate.webp',
+    },
+    'vi':{
+        'name':'Vi',
+        'cost': 5,
+        'thumb':'Vi.webp',
+    },
+    'vladimir':{
+        'name':'Vladimir',
+        'cost': 5,
+        'thumb':'Vladimir.webp',
+    },
+    'zeri':{
+        'name':'Zeri',
+        'cost': 5,
+        'thumb':'Zeri.webp',
+    },
+    'baron':{
+        'name':'LeBaron',
+        'cost': 7,
+        'thumb':'BaronNashor.webp',
+    },
+    'rakan':{
+        'name':'Rakan',
+        'cost': 7,
+        'thumb':'Rakan.webp',
+    },
+    'smeech':{
+        'name':'Smeech',
+        'cost': 7,
+        'thumb':'Smeech.webp',
+    },
+    'sona':{
+        'name':'Sona',
+        'cost': 7,
+        'thumb':'Sona.webp',
     },
 }
