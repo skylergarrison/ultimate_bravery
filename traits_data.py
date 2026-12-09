@@ -530,7 +530,7 @@ champions_data = {
     'kaisa':{
         'name':'Kai\'Sa',
         'cost': 3,
-        'thumb':'KaiSa.webp',
+        'thumb':'Kaisa.webp',
     },
     'malzahar':{
         'name':'Malzahar',
