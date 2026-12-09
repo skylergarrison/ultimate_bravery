@@ -301,6 +301,7 @@ low_pop_traits = [
     'Indie',
     'Mariachi',
     'One Monster Band',
+    'Producer',
     'Record Mogul',
     'Synthwave',
     'Tango',
